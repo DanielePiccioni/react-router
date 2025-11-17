@@ -1,6 +1,7 @@
-import Home from "./pages/HOme"
+import Home from "./pages/Home"
 import About from "./pages/About";
 import Products from "./pages/Products"
+import Navbar from "./components/Navbar";
 
 function App() {
 
