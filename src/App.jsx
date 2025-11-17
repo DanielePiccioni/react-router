@@ -8,7 +8,10 @@ function App() {
 
   return (
     <>
-      <h1>meow</h1>
+      <Navbar />
+      <Home />
+      <About />
+      <Products />
     </>
   )
 }
